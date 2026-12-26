@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 118" width="100%" role="img" aria-label="Footer quote by Alan Kay">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#15192B"/>
+    </linearGradient>
+    <linearGradient id="topAccent" x1="120" y1="0" x2="760" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#7AA2F7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="878" height="116" rx="14" fill="url(#footerBg)" stroke="#282E4A" stroke-width="1.3"/>
+  <rect x="120" y="0.5" width="640" height="2" rx="1" fill="url(#topAccent)"/>
+
+  <text x="440" y="42" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-style="italic" fill="#E6EDF3">"The best way to predict the future is to invent it."</text>
+  <text x="440" y="65" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#A78BFA">— Alan Kay</text>
+
+  <line x1="330" y1="80" x2="550" y2="80" stroke="#222840" stroke-width="1"/>
+  <text x="440" y="99" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">✨ Thanks for visiting · Crafted by Andi Ikhlas</text>
+</svg>
