@@ -1,47 +1,81 @@
 <div align="center">
 
-<img src="./assets/header-clean.svg" alt="Andi Ikhlas Mallomo — Full-Stack Developer" width="100%" />
+# Hi there, I'm Andi Ikhlas 👋
 
-<br/><br/>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&height=55&lines=Building+intelligent+software+solutions+🚀;AI+%26+Machine+Learning+Explorer+🤖;Full-Stack+Web+Developer+💻;Always+learning%2C+always+building+⚡)](https://git.io/typing-svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/ikhlaass/)
-[![Instagram](https://img.shields.io/badge/Instagram-18181B?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://instagram.com/ikhlaass___)
-[![Email](https://img.shields.io/badge/Email-F37325?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andiikhlas107@gmail.com)
+![Software Developer](https://img.shields.io/badge/Software%20Developer-1A1B26?style=flat-square)
+![AI & ML Enthusiast](https://img.shields.io/badge/AI%20%26%20ML%20Enthusiast-7AA2F7?style=flat-square)
+![Indonesia](https://img.shields.io/badge/Indonesia%20🇮🇩-BB9AF7?style=flat-square)
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ikhlaass)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/ikhlaass___)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:andiikhlas107@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ikhlaass)
 
 </div>
 
 <br/>
 
-Informatics Engineering student at **Universitas Muslim Indonesia (FIKOM UMI)** and **IC-Labs Assistant** based in Makassar. I build practical full-stack web and cross-platform apps using **Laravel**, **React / Next.js**, **Node.js**, and **Flutter**—from campus certification & lab portals to payment-integrated POS and AI-assisted tools.
+
 
 ---
 
-### Selected Projects
+<!-- About Me -->
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"/> About Me
 
-- **[FIKOM Certification Center](https://github.com/lastWannn/FikomCertificationCenter)** — Official IT certification portal for FIKOM UMI featuring Email OTP auth, Midtrans checkout, QR attendance, and automated PDF certificates (`Laravel`, `PHP`, `Tailwind CSS`)
-- **[AIFinance](https://github.com/ikhlaass/AIFinance)** — Personal finance, portfolio, and debt management web app with live market quotes and a Gemini AI advisor (`React`, `Express`, `MySQL`)
-- **[Nasi Goreng Rempah POS](https://github.com/ikhlaass/Kasir)** — Offline-first restaurant POS with Kitchen Display, Bluetooth thermal receipt printing, and owner analytics (`Flutter`, `SQLite`, `Supabase`)
-- **[ICLABS Reservation Portal](https://github.com/TUBES-CA-25/Sistem-Peminjaman-Lab)** — Computer laboratory scheduling system managing 10 labs with a 7-day conflict matrix and OTP onboarding (`PHP`, `REST API`)
-- **[Choice Cafe](https://github.com/ikhlaass/Choice-Cafe)** — Table QR self-ordering web app with Xendit QRIS payment integration (`Laravel`, `Tailwind CSS`)
+```python
+class AndiIkhlas:
+    def __init__(self):
+        self.name       = "Andi Ikhlas"
+        self.location   = "Indonesia 🇮🇩"
+        self.role       = "Software Developer"
+        self.focus      = ["Artificial Intelligence", "Machine Learning", "Web Development"]
+        self.hobbies    = ["Coding at 2AM ☕", "Exploring new tech 🔭", "Problem solving 🧩"]
+
+    def currently(self):
+        return {
+            "building"  : "AI-Powered Telegram Finance Bot 🤖",
+            "learning"  : "Machine Learning, Deep Learning & System Design 📚",
+            "open_to"   : "Collaborations & Freelance Projects 🤝",
+        }
+
+    def fun_fact(self):
+        return "I debug at 2AM and it somehow works ☕"
+
+me = AndiIkhlas()
+```
+
+<br/>
 
 ---
 
-### Tech Stack
+<!-- Tech Stack -->
+## 🛠️ Tech Stack & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,php,laravel,nodejs,express&perline=9" height="40" alt="TypeScript, JavaScript, React, Next.js, Tailwind, PHP, Laravel, Node.js, Express" />
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,html,css,nodejs,react,flask,bootstrap,tailwind&perline=12" />
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,mysql,postgres,supabase,git,linux,figma,vscode&perline=9" height="40" alt="Flutter, Dart, MySQL, PostgreSQL, Supabase, Git, Linux, Figma, VS Code" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,mysql,figma&perline=12" />
 
 </div>
 
+<br/>
+
 ---
 
+<!-- Footer -->
 <div align="center">
 
-<sub>NVIDIA Deep Learning & Dicoding Certified · Always open to collaborations & freelance projects</sub>
+> *"The best way to predict the future is to invent it."* — Alan Kay
+
+<br/>
+
+**✨ Thanks for visiting!**
 
 </div>
