@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Andi Ikhlas. Full-Stack Developer — Portfolio Hero" width="100%" />
+<img src="./assets/portfolio-hero.svg" alt="Andi Ikhlas. Full-Stack Developer — Portfolio Hero" width="100%" />
 
 <br/><br/>
 
@@ -12,7 +12,7 @@
 
 <br/>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./assets/editorial-divider.svg" width="100%" alt="" />
 
 ### About & Snapshot
 
@@ -55,7 +55,7 @@
 
 <br/>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./assets/editorial-divider.svg" width="100%" alt="" />
 
 ### Technologies & Tools
 
@@ -79,8 +79,8 @@
 
 <br/>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./assets/editorial-divider.svg" width="100%" alt="" />
 
 <div align="center">
-  <img src="./assets/footer.svg" alt="AndiIkhlas — Makassar, Indonesia" width="100%" />
+  <img src="./assets/portfolio-footer.svg" alt="AndiIkhlas — Makassar, Indonesia" width="100%" />
 </div>
