@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 248" width="100%" role="img" aria-label="About Andi Ikhlas — Interactive Developer Bento">
+  <defs>
+    <linearGradient id="abBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090C14"/>
+      <stop offset="100%" stop-color="#121726"/>
+    </linearGradient>
+    <linearGradient id="abAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <clipPath id="abLeftClip">
+      <rect x="1" y="1" width="528" height="246" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <!-- Left Bento: Sleek IDE Card replacing plain Markdown code block -->
+  <g clip-path="url(#abLeftClip)">
+    <rect x="1" y="1" width="528" height="246" rx="16" fill="url(#abBg)"/>
+    <rect x="24" y="1" width="90" height="3" rx="1.5" fill="url(#abAccent)">
+      <animate attributeName="width" values="70;140;70" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1" y="1" width="528" height="246" rx="16" fill="none" stroke="#22293D" stroke-width="1.3"/>
+
+  <!-- IDE Header Bar -->
+  <circle cx="24" cy="24" r="4" fill="#EF4444"/>
+  <circle cx="39" cy="24" r="4" fill="#F59E0B"/>
+  <circle cx="54" cy="24" r="4" fill="#10B981"/>
+  <text x="74" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#94A3B8">andi_ikhlas.py</text>
+  <rect x="442" y="14" width="68" height="20" rx="10" fill="#161D2E" stroke="#28324B"/>
+  <text x="476" y="27.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#A78BFA">PYTHON</text>
+  <line x1="18" y1="42" x2="510" y2="42" stroke="#1E2538"/>
+
+  <!-- Syntax-Highlighted Lines with Line Numbers -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    <text x="24" y="66" fill="#475569">01</text>
+    <text x="52" y="66" fill="#C084FC">class <tspan fill="#38BDF8" font-weight="700">AndiIkhlas</tspan><tspan fill="#94A3B8">:</tspan></text>
+
+    <text x="24" y="88" fill="#475569">02</text>
+    <text x="72" y="88" fill="#94A3B8">name</text>
+    <text x="142" y="88" fill="#7AA2F7">=</text>
+    <text x="158" y="88" fill="#34D399">"Andi Ikhlas"</text>
+
+    <text x="24" y="110" fill="#475569">03</text>
+    <text x="72" y="110" fill="#94A3B8">role</text>
+    <text x="142" y="110" fill="#7AA2F7">=</text>
+    <text x="158" y="110" fill="#34D399">"Software &amp; AI Developer"</text>
+
+    <text x="24" y="132" fill="#475569">04</text>
+    <text x="72" y="132" fill="#94A3B8">location</text>
+    <text x="142" y="132" fill="#7AA2F7">=</text>
+    <text x="158" y="132" fill="#34D399">"Indonesia"</text>
+
+    <text x="24" y="154" fill="#475569">05</text>
+    <text x="72" y="154" fill="#94A3B8">focus</text>
+    <text x="142" y="154" fill="#7AA2F7">=</text>
+    <text x="158" y="154" fill="#FBBF24">["AI / ML", "Full-Stack", "UI"]</text>
+
+    <text x="24" y="176" fill="#475569">06</text>
+    <text x="72" y="176" fill="#94A3B8">status</text>
+    <text x="142" y="176" fill="#7AA2F7">=</text>
+    <text x="158" y="176" fill="#34D399">"Open to Collaborate"</text>
+
+    <text x="24" y="198" fill="#475569">07</text>
+    <text x="72" y="198" fill="#94A3B8">motto</text>
+    <text x="142" y="198" fill="#7AA2F7">=</text>
+    <text x="158" y="198" fill="#A78BFA">"Debug at 2AM, ship by sunrise ☕"</text>
+
+    <text x="24" y="224" fill="#475569">08</text>
+    <text x="52" y="224" fill="#64748B"># running locally... <tspan fill="#34D399">ready</tspan></text>
+    <rect x="234" y="213" width="7" height="13" rx="1.5" fill="#38BDF8">
+      <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Right Column: 2 Stacked Modern Bento Cards -->
+  <!-- Top Right Card: Current Focus -->
+  <g transform="translate(544, 1)">
+    <rect x="0" y="0" width="335" height="118" rx="16" fill="url(#abBg)" stroke="#22293D" stroke-width="1.3"/>
+    <text x="20" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1" fill="#38BDF8">01 · CURRENTLY</text>
+    <circle cx="312" cy="24" r="3.8" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+
+    <g transform="translate(20, 44)">
+      <circle cx="6" cy="6" r="3.2" fill="#A78BFA"/>
+      <text x="18" y="9.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#F1F5F9">Building intelligent web &amp; app solutions</text>
+
+      <circle cx="6" cy="30" r="3.2" fill="#38BDF8"/>
+      <text x="18" y="33.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#F1F5F9">Exploring ML, Deep Learning &amp; Systems</text>
+
+      <circle cx="6" cy="54" r="3.2" fill="#34D399"/>
+      <text x="18" y="57.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#F1F5F9">Open to collaborations &amp; open-source</text>
+    </g>
+  </g>
+
+  <!-- Bottom Right Card: Animated Dev Rhythm Grid -->
+  <g transform="translate(544, 131)">
+    <rect x="0" y="0" width="335" height="116" rx="16" fill="url(#abBg)" stroke="#22293D" stroke-width="1.3"/>
+    <text x="20" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1" fill="#A78BFA">02 · DEV RHYTHM</text>
+    <text x="315" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#94A3B8">2AM Mode ☕</text>
+
+    <!-- Animated Contribution / Pulse Matrix -->
+    <g transform="translate(20, 44)">
+      <!-- Row 1 -->
+      <rect x="0" y="0" width="14" height="14" rx="3.5" fill="#1E2538"/>
+      <rect x="19" y="0" width="14" height="14" rx="3.5" fill="#38BDF8" opacity="0.45">
+        <animate attributeName="opacity" values="0.35;0.9;0.35" dur="3.2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="38" y="0" width="14" height="14" rx="3.5" fill="#A78BFA" opacity="0.8"/>
+      <rect x="57" y="0" width="14" height="14" rx="3.5" fill="#1E2538"/>
+      <rect x="76" y="0" width="14" height="14" rx="3.5" fill="#34D399" opacity="0.75">
+        <animate attributeName="opacity" values="0.4;0.95;0.4" dur="2.7s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="95" y="0" width="14" height="14" rx="3.5" fill="#38BDF8" opacity="0.65"/>
+      <rect x="114" y="0" width="14" height="14" rx="3.5" fill="#A78BFA" opacity="0.4"/>
+      <rect x="133" y="0" width="14" height="14" rx="3.5" fill="#34D399" opacity="0.9"/>
+      <rect x="152" y="0" width="14" height="14" rx="3.5" fill="#1E2538"/>
+      <rect x="171" y="0" width="14" height="14" rx="3.5" fill="#38BDF8" opacity="0.85">
+        <animate attributeName="opacity" values="0.85;0.35;0.85" dur="3.4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="190" y="0" width="14" height="14" rx="3.5" fill="#A78BFA" opacity="0.7"/>
+      <rect x="209" y="0" width="14" height="14" rx="3.5" fill="#1E2538"/>
+      <rect x="228" y="0" width="14" height="14" rx="3.5" fill="#34D399" opacity="0.6"/>
+      <rect x="247" y="0" width="14" height="14" rx="3.5" fill="#A78BFA" opacity="0.95"/>
+      <rect x="266" y="0" width="14" height="14" rx="3.5" fill="#38BDF8" opacity="0.5"/>
+      <rect x="285" y="0" width="14" height="14" rx="3.5" fill="#34D399" opacity="0.8"/>
+
+      <!-- Row 2 -->
+      <rect x="0" y="19" width="14" height="14" rx="3.5" fill="#A78BFA" opacity="0.65"/>
+      <rect x="19" y="19" width="14" height="14" rx="3.5" fill="#34D399" opacity="0.85"/>
+      <rect x="38" y="19" width="14" height="14" rx="3.5" fill="#1E2538"/>
+      <rect x="57" y="19" width="14" height="14" rx="3.5" fill="#38BDF8" opacity="0.75">
+        <animate attributeName="opacity" values="0.3;0.9;0.3" dur="2.9s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="76" y="19" width="14" height="14" rx="3.5" fill="#A78BFA" opacity="0.5"/>
+      <rect x="95" y="19" width="14" height="14" rx="3.5" fill="#1E2538"/>
+      <rect x="114" y="19" width="14" height="14" rx="3.5" fill="#34D399" opacity="0.85"/>
+      <rect x="133" y="19" width="14" height="14" rx="3.5" fill="#38BDF8" opacity="0.55"/>
+      <rect x="152" y="19" width="14" height="14" rx="3.5" fill="#A78BFA" opacity="0.9">
+        <animate attributeName="opacity" values="0.9;0.35;0.9" dur="3.1s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="171" y="19" width="14" height="14" rx="3.5" fill="#1E2538"/>
+      <rect x="190" y="19" width="14" height="14" rx="3.5" fill="#34D399" opacity="0.75"/>
+      <rect x="209" y="19" width="14" height="14" rx="3.5" fill="#38BDF8" opacity="0.9"/>
+      <rect x="228" y="19" width="14" height="14" rx="3.5" fill="#1E2538"/>
+      <rect x="247" y="19" width="14" height="14" rx="3.5" fill="#34D399" opacity="0.5"/>
+      <rect x="266" y="19" width="14" height="14" rx="3.5" fill="#A78BFA" opacity="0.85">
+        <animate attributeName="opacity" values="0.35;0.95;0.35" dur="2.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="285" y="19" width="14" height="14" rx="3.5" fill="#1E2538"/>
+
+      <!-- Row 3 -->
+      <rect x="0" y="38" width="14" height="14" rx="3.5" fill="#38BDF8" opacity="0.45"/>
+      <rect x="19" y="38" width="14" height="14" rx="3.5" fill="#1E2538"/>
+      <rect x="38" y="38" width="14" height="14" rx="3.5" fill="#34D399" opacity="0.7"/>
+      <rect x="57" y="38" width="14" height="14" rx="3.5" fill="#A78BFA" opacity="0.9"/>
+      <rect x="76" y="38" width="14" height="14" rx="3.5" fill="#38BDF8" opacity="0.6"/>
+      <rect x="95" y="38" width="14" height="14" rx="3.5" fill="#34D399" opacity="0.9">
+        <animate attributeName="opacity" values="0.9;0.35;0.9" dur="3.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="114" y="38" width="14" height="14" rx="3.5" fill="#1E2538"/>
+      <rect x="133" y="38" width="14" height="14" rx="3.5" fill="#A78BFA" opacity="0.6"/>
+      <rect x="152" y="38" width="14" height="14" rx="3.5" fill="#38BDF8" opacity="0.8"/>
+      <rect x="171" y="38" width="14" height="14" rx="3.5" fill="#34D399" opacity="0.5"/>
+      <rect x="190" y="38" width="14" height="14" rx="3.5" fill="#1E2538"/>
+      <rect x="209" y="38" width="14" height="14" rx="3.5" fill="#A78BFA" opacity="0.85"/>
+      <rect x="228" y="38" width="14" height="14" rx="3.5" fill="#38BDF8" opacity="0.75">
+        <animate attributeName="opacity" values="0.3;0.85;0.3" dur="2.8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="247" y="38" width="14" height="14" rx="3.5" fill="#1E2538"/>
+      <rect x="266" y="38" width="14" height="14" rx="3.5" fill="#34D399" opacity="0.85"/>
+      <rect x="285" y="38" width="14" height="14" rx="3.5" fill="#A78BFA" opacity="0.7"/>
+    </g>
+  </g>
+</svg>
