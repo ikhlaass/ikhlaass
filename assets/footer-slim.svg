@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 76" width="100%" role="img" aria-label="Footer — Andi Ikhlas">
+  <defs>
+    <linearGradient id="fsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090C14"/>
+      <stop offset="100%" stop-color="#121726"/>
+    </linearGradient>
+    <linearGradient id="fsWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#7AA2F7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="fsWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.14"/>
+    </linearGradient>
+    <clipPath id="fsClip">
+      <rect x="1" y="1" width="878" height="74" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#fsClip)">
+    <rect x="1" y="1" width="878" height="74" rx="14" fill="url(#fsBg)"/>
+    <path fill="url(#fsWave1)" d="M0 54 C 190 42, 360 66, 540 52 C 700 42, 790 62, 880 50 L 880 76 L 0 76 Z">
+      <animate attributeName="d"
+        values="M0 54 C 190 42, 360 66, 540 52 C 700 42, 790 62, 880 50 L 880 76 L 0 76 Z;
+                M0 58 C 200 68, 370 42, 560 56 C 710 66, 800 46, 880 56 L 880 76 L 0 76 Z;
+                M0 54 C 190 42, 360 66, 540 52 C 700 42, 790 62, 880 50 L 880 76 L 0 76 Z"
+        dur="8s" repeatCount="indefinite"/>
+    </path>
+    <path fill="url(#fsWave2)" d="M0 60 C 210 70, 400 48, 600 60 C 730 68, 815 52, 880 58 L 880 76 L 0 76 Z">
+      <animate attributeName="d"
+        values="M0 60 C 210 70, 400 48, 600 60 C 730 68, 815 52, 880 58 L 880 76 L 0 76 Z;
+                M0 56 C 210 46, 390 68, 590 54 C 720 46, 805 64, 880 54 L 880 76 L 0 76 Z;
+                M0 60 C 210 70, 400 48, 600 60 C 730 68, 815 52, 880 58 L 880 76 L 0 76 Z"
+        dur="10s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <rect x="1" y="1" width="878" height="74" rx="14" fill="none" stroke="#22293D" stroke-width="1.3"/>
+
+  <text x="26" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#CBD5E1" font-style="italic">"The best way to predict the future is to invent it." — Alan Kay</text>
+  <circle cx="688" cy="30" r="3.5" fill="#34D399">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="854" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94A3B8">Andi Ikhlas · @ikhlaass</text>
+</svg>
