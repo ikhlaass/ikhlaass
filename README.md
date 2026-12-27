@@ -1,13 +1,12 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Andi Ikhlas Mallomo — Full-Stack Developer & IC-Labs Assistant" width="100%" />
+<img src="./assets/hero.svg" alt="Andi Ikhlas. Full-Stack Developer — Portfolio Hero" width="100%" />
 
 <br/><br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ikhlaass)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/ikhlaass/)
-[![Instagram](https://img.shields.io/badge/Instagram-18181B?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://instagram.com/ikhlaass___)
-[![Email Me](https://img.shields.io/badge/Email_Me-F37325?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andiikhlas107@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-@ikhlaass-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ikhlaass)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-in/ikhlaass-18181B?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/ikhlaass/)
+[![Email](https://img.shields.io/badge/Let's_Talk-F37325?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andiikhlas107@gmail.com)
 
 </div>
 
@@ -15,34 +14,42 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### Current Focus
+### About & Snapshot
 
 <div align="center">
-  <img src="./assets/focus.svg" alt="Building Next.js, Laravel & AI Tools · IC-Labs & XAI Research · Open to Full-Time & Freelance" width="100%" />
+  <img src="./assets/about.svg" alt="Bridging visual craft with practical full-stack engineering — GPA 3.98, 10+ systems, 6 certificates" width="100%" />
 </div>
 
+> *"Great software solves real operational bottlenecks—from automating campus lab reservations to letting cafe customers scan a table QR and pay in seconds."* — **Andi Ikhlas Mallomo**
+
 <br/>
 
-### Flagship Systems & Builds
+### Flagship Websites & Systems
 
-| Project | Domain | What It Does | Core Stack |
-| :--- | :--- | :--- | :--- |
-| **[FIKOM Certification Center](https://github.com/lastWannn/FikomCertificationCenter)** | Campus | IT certification portal with Email OTP, Midtrans checkout, QR attendance & DomPDF certificates | `Laravel` · `PHP 8.3` · `Midtrans` |
-| **Esteh Solo — Multi-Channel POS** | Cross-Platform | Beverage POS & Owner Workspace tracking Cash, QRIS, GoFood & ShopeeFood net profit | `Flutter` · `Dart` · `Supabase` |
-| **[AIFinance](https://github.com/ikhlaass/AIFinance)** | Full-Stack Web | Wealth, debt & portfolio tracker with Yahoo Finance quotes & Gemini AI advisor | `React` · `Express 5` · `MySQL` |
-| **[Nasi Goreng Rempah — POS](https://github.com/ikhlaass/Kasir)** | Cross-Platform | Offline POS (**6.1K+ txns**) with Kitchen Display, Bluetooth receipt printer & 3×3 lock | `Flutter` · `SQLite` · `Supabase` |
-| **[ICLABS — Lab Reservation](https://github.com/TUBES-CA-25/Sistem-Peminjaman-Lab)** | Campus | 10-lab scheduling portal with 7-day conflict matrix, Email OTP & PDF proposals | `PHP 8` · `REST API` · `OTP` |
-| **[Choice Cafe](https://github.com/ikhlaass/Choice-Cafe)** | F&B Web | Table QR self-order web app with AJAX cart notes & Xendit QRIS webhook checkout | `Laravel 12` · `Xendit` · `Tailwind` |
+<div align="center">
+  <img src="./assets/folders.svg" alt="Selected Works: FCC UMI, Esteh Solo, AIFinance, Nasgor POS, ICLABS Lab" width="100%" />
+</div>
+
+| # | Project | Metric | Summary | Stack |
+| :--- | :--- | :--- | :--- | :--- |
+| `01` | **[FIKOM Certification Center](https://github.com/lastWannn/FikomCertificationCenter)** | `4-in-1` | Official FIKOM UMI IT certification portal with Email OTP auth, Midtrans checkout, QR attendance & DomPDF certificates | `Laravel` · `PHP 8.3` · `Midtrans` · `DomPDF` |
+| `02` | **Esteh Solo — Multi-Channel POS** | `4 Channels` | Beverage outlet POS & Owner Workspace tracking Cash, QRIS, GoFood & ShopeeFood net profit across 33 items | `Flutter` · `Dart` · `Supabase` |
+| `03` | **[AIFinance — Wealth & Copilot](https://github.com/ikhlaass/AIFinance)** | `AI+` | Personal finance, portfolio & debt tracker with Yahoo Finance quotes, Chart.js & Gemini AI advisor | `React` · `Express 5` · `MySQL` · `Gemini AI` |
+| `04` | **[Nasi Goreng Rempah — POS](https://github.com/ikhlaass/Kasir)** | `6.1K+ txns` | Offline-capable restaurant POS with Kitchen Display, Bluetooth ESC/POS printing & 3×3 owner analytics | `Flutter` · `SQLite` · `Supabase` |
+| `05` | **[ICLABS — Lab Reservation](https://github.com/TUBES-CA-25/Sistem-Peminjaman-Lab)** | `10 Labs` | FIKOM UMI computer lab portal with 7-day conflict matrix, Email OTP onboarding & PDF proposal tracking | `PHP 8` · `REST API` · `Email OTP` |
 
 <details>
-<summary>More builds & research (BimbingIn, AwanKita, Annis Find, ELITECH, IMCOM XAI)</summary>
+<summary><b>More builds, mobile apps & research (6 additional works)</b></summary>
 <br/>
 
-- **BimbingIn** — 3-service distributed thesis consultation system (`React 18` · `Node.js` · `Sheets API v4` · `Telegraf`)
-- **AwanKita** — Real-time weather web app deployed on Ubuntu 24.04 LTS VPS (`PHP cURL` · `OpenWeather` · `Nginx`)
-- **Annis Find** — Realtime GPS & geofencing mobile utility (`Expo` · `React Native` · `Supabase` · `Leaflet`)
-- **[ELITECH Web Studio](https://github.com/aahzr/portofolio)** — Collaborative studio showcase (`React` · `Vite` · `GSAP`)
-- **IMCOM 2027 Research** — Grad-CAM faithfulness evaluation in fundus image classification (`Deep Learning` · `MobileNetV2` · `XAI`)
+| Year | Project | Context | Stack | Link |
+| :--- | :--- | :--- | :--- | :--- |
+| `2026` | **Choice Cafe — QR Self-Order** | F&B Business | `Laravel 12` · `Xendit QRIS` · `Tailwind` | [GitHub](https://github.com/ikhlaass/Choice-Cafe) |
+| `2026` | **BimbingIn — Thesis Consultation** | Distributed Systems | `React 18` · `Node.js` · `Sheets API` · `Telegraf` | — |
+| `2026` | **AwanKita — Real-Time Weather** | Cloud Computing | `PHP cURL` · `OpenWeather` · `Ubuntu VPS` · `Nginx` | — |
+| `2026` | **Annis Find — GPS & Geofencing** | Mobile (iOS/Android) | `Expo` · `React Native` · `Supabase` · `Leaflet` | — |
+| `2026` | **ELITECH Studio Portfolio** | PortoTeam | `React` · `Vite` · `GSAP` · `SEO` | [GitHub](https://github.com/aahzr/portofolio) |
+| `2026` | **Grad-CAM Fundus Classification** | IMCOM 2027 Research | `Deep Learning` · `MobileNetV2` · `Grad-CAM` · `XAI` | — |
 
 </details>
 
@@ -50,60 +57,30 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### About
+### Technologies & Tools
 
-```python
-class AndiIkhlasMallomo:
-    def __init__(self):
-        self.role      = "Full-Stack Developer & IC-Labs Assistant"
-        self.education = "Informatics Engineering (RPL) @ FIKOM UMI · GPA 3.98"
-        self.location  = "Makassar, South Sulawesi (UTC+8)"
-        self.focus     = ["Full-Stack Web", "Cross-Platform POS", "Applied AI & XAI"]
-
-    def currently(self):
-        return {
-            "building": "Next.js / React interfaces, Laravel payment flows & AI tools",
-            "research": "Explainable AI (Grad-CAM) & Distributed Campus Systems",
-            "open_to" : "Full-Time Roles & Freelance Projects",
-        }
-
-me = AndiIkhlasMallomo()
-```
+<div align="center">
+  <img src="./assets/stack.svg" alt="Frontend & UI Systems, Backend APIs & Infra, Mobile Payments & AI" width="100%" />
+</div>
 
 <br/>
 
-### Technologies & Arsenal
+### Journey & Verified Certificates
 
-**Frontend & UI**
-<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,figma&perline=12" height="36" alt="React, Next.js, TypeScript, JavaScript, Tailwind, HTML, CSS, Figma" />
+- **2025 – 2026 · Full-Stack Web & Mobile Developer** — Independent & client products (*Choice Cafe*, *AIFinance*, *Nasi Goreng Rempah POS*, *Esteh Solo POS*, *Annis Find*)
+- **2025 – 2026 · Campus Systems Co-Developer** — FIKOM UMI (*FIKOM Certification Center*, *ICLABS Laboratory Reservation Portal*)
+- **2025 – 2026 · Co-Founder & Design Director** — ELITECH Web Studio / PortoTeam (*React + GSAP* showcases & team platforms)
+- **Informatics Engineering · UMI** — IC-Labs Assistant (`GPA 3.98`), Distributed Systems, Ubuntu VPS & Explainable AI (*Grad-CAM*)
 
-**Backend, Databases & Infra**
-<br/>
-<img src="https://skillicons.dev/icons?i=laravel,php,nodejs,express,mysql,postgres,supabase,sqlite,nginx,linux&perline=12" height="36" alt="Laravel, PHP, Node.js, Express, MySQL, PostgreSQL, Supabase, SQLite, Nginx, Linux" />
-
-**Cross-Platform, AI & DevTools**
-<br/>
-<img src="https://skillicons.dev/icons?i=flutter,dart,tensorflow,git,github,vscode&perline=12" height="36" alt="Flutter, Dart, TensorFlow, Git, GitHub, VS Code" />
-
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-18181B?style=flat-square&logo=googlegemini&logoColor=74C1D7)
-![Expo](https://img.shields.io/badge/Expo_/_React_Native-18181B?style=flat-square&logo=expo&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP_Motion-18181B?style=flat-square&logo=greensock&logoColor=A4D0A0)
-![Midtrans](https://img.shields.io/badge/Midtrans-18181B?style=flat-square&logoColor=white)
-![Xendit QRIS](https://img.shields.io/badge/Xendit_QRIS-18181B?style=flat-square&logoColor=white)
-
-<br/>
-
-### Verified Certifications
-
-- **NVIDIA** — [Fundamentals of Deep Learning](https://learn.nvidia.com/certificates?id=PQPvGk9TRlmFll_IRV3iaQ) (`Aug 2025`)
-- **Codepolitan** — [JavaScript](https://codepolitan.com/c/4VP7GM6) · [Bootstrap CSS](https://codepolitan.com/c/NCGHPWT) · [Dasar CSS](https://codepolitan.com/c/E90JINQ) · [Dasar HTML](https://codepolitan.com/c/ZXVRTJN)
-- **Dicoding Academy** — [Belajar Dasar Pemrograman Web](https://www.dicoding.com/certificates/EYX4VOEYOZDL) (`Jun 2024`)
+**Certificates:**
+`NVIDIA` [Fundamentals of Deep Learning](https://learn.nvidia.com/certificates?id=PQPvGk9TRlmFll_IRV3iaQ) (`Aug 2025`) ·
+`Dicoding` [Pemrograman Web](https://www.dicoding.com/certificates/EYX4VOEYOZDL) (`Jun 2024`) ·
+`Codepolitan` [JavaScript](https://codepolitan.com/c/4VP7GM6) · [Bootstrap](https://codepolitan.com/c/NCGHPWT) · [CSS](https://codepolitan.com/c/E90JINQ) · [HTML](https://codepolitan.com/c/ZXVRTJN)
 
 <br/>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
-  <img src="./assets/footer.svg" alt="Great software solves real operational bottlenecks — Andi Ikhlas Mallomo" width="100%" />
+  <img src="./assets/footer.svg" alt="AndiIkhlas — Makassar, Indonesia" width="100%" />
 </div>
