@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 120" width="100%" role="img" aria-label="Footer — Andi Ikhlas">
+  <defs>
+    <linearGradient id="fwBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D14"/>
+      <stop offset="100%" stop-color="#141826"/>
+    </linearGradient>
+    <linearGradient id="fwWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#7AA2F7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="fwWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.18"/>
+    </linearGradient>
+    <clipPath id="fwClip">
+      <rect x="1" y="1" width="878" height="118" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#fwClip)">
+    <rect x="1" y="1" width="878" height="118" rx="16" fill="url(#fwBg)"/>
+
+    <path fill="url(#fwWave1)" d="M0 80 C 180 56, 340 104, 520 78 C 680 56, 780 94, 880 76 L 880 120 L 0 120 Z">
+      <animate attributeName="d"
+        values="M0 80 C 180 56, 340 104, 520 78 C 680 56, 780 94, 880 76 L 880 120 L 0 120 Z;
+                M0 86 C 190 106, 350 58, 540 84 C 700 104, 790 64, 880 84 L 880 120 L 0 120 Z;
+                M0 80 C 180 56, 340 104, 520 78 C 680 56, 780 94, 880 76 L 880 120 L 0 120 Z"
+        dur="8s" repeatCount="indefinite"/>
+    </path>
+
+    <path fill="url(#fwWave2)" d="M0 92 C 210 110, 390 68, 590 92 C 720 106, 810 76, 880 90 L 880 120 L 0 120 Z">
+      <animate attributeName="d"
+        values="M0 92 C 210 110, 390 68, 590 92 C 720 106, 810 76, 880 90 L 880 120 L 0 120 Z;
+                M0 84 C 200 64, 380 106, 580 82 C 710 68, 800 100, 880 82 L 880 120 L 0 120 Z;
+                M0 92 C 210 110, 390 68, 590 92 C 720 106, 810 76, 880 90 L 880 120 L 0 120 Z"
+        dur="10s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <rect x="1" y="1" width="878" height="118" rx="16" fill="none" stroke="#252B3D" stroke-width="1.3"/>
+
+  <rect x="218" y="18" width="444" height="32" rx="16" fill="#131724" stroke="#2A3248" stroke-width="1"/>
+  <circle cx="240" cy="34" r="4" fill="#A78BFA">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="254" y="38.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Thanks for visiting — let's build something cool.</text>
+
+  <text x="440" y="70" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#94A3B8">Andi Ikhlas · @ikhlaass · Indonesia 🇮🇩</text>
+</svg>
