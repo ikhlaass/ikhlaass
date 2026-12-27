@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240" width="100%" role="img" aria-label="About Andi Ikhlas — IDE and Dev Rhythm">
+  <defs>
+    <linearGradient id="av3Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="100%" stop-color="#111114"/>
+    </linearGradient>
+    <clipPath id="av3Clip">
+      <rect x="1" y="1" width="528" height="238" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <!-- Left IDE Card -->
+  <g clip-path="url(#av3Clip)">
+    <rect x="1" y="1" width="528" height="238" rx="12" fill="url(#av3Bg)"/>
+    <rect x="22" y="1" width="76" height="2.5" rx="1.25" fill="#F37325">
+      <animate attributeName="width" values="60;116;60" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1" y="1" width="528" height="238" rx="12" fill="none" stroke="#27272A" stroke-width="1.2"/>
+
+  <circle cx="24" cy="23" r="3.6" fill="#52525B"/>
+  <circle cx="38" cy="23" r="3.6" fill="#52525B"/>
+  <circle cx="52" cy="23" r="3.6" fill="#52525B"/>
+  <text x="72" y="26.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#A1A1AA">andi_ikhlas.py</text>
+  <rect x="444" y="13" width="66" height="20" rx="5" fill="#18181B" stroke="#27272A"/>
+  <text x="477" y="26.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#A1A1AA">PYTHON</text>
+  <line x1="18" y1="41" x2="510" y2="41" stroke="#1F1F23"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    <text x="24" y="64" fill="#52525B">01</text>
+    <text x="52" y="64" fill="#F37325">class <tspan fill="#FAFAFA" font-weight="700">AndiIkhlas</tspan><tspan fill="#71717A">:</tspan></text>
+
+    <text x="24" y="86" fill="#52525B">02</text>
+    <text x="72" y="86" fill="#A1A1AA">name</text>
+    <text x="142" y="86" fill="#71717A">=</text>
+    <text x="158" y="86" fill="#A3E635">"Andi Ikhlas"</text>
+
+    <text x="24" y="108" fill="#52525B">03</text>
+    <text x="72" y="108" fill="#A1A1AA">role</text>
+    <text x="142" y="108" fill="#71717A">=</text>
+    <text x="158" y="108" fill="#A3E635">"Software Developer"</text>
+
+    <text x="24" y="130" fill="#52525B">04</text>
+    <text x="72" y="130" fill="#A1A1AA">location</text>
+    <text x="142" y="130" fill="#71717A">=</text>
+    <text x="158" y="130" fill="#A3E635">"Indonesia"</text>
+
+    <text x="24" y="152" fill="#52525B">05</text>
+    <text x="72" y="152" fill="#A1A1AA">focus</text>
+    <text x="142" y="152" fill="#71717A">=</text>
+    <text x="158" y="152" fill="#FBBF24">["AI / ML", "Web", "Systems"]</text>
+
+    <text x="24" y="174" fill="#52525B">06</text>
+    <text x="72" y="174" fill="#A1A1AA">status</text>
+    <text x="142" y="174" fill="#71717A">=</text>
+    <text x="158" y="174" fill="#A3E635">"Open to Collaborate"</text>
+
+    <text x="24" y="196" fill="#52525B">07</text>
+    <text x="72" y="196" fill="#A1A1AA">motto</text>
+    <text x="142" y="196" fill="#71717A">=</text>
+    <text x="158" y="196" fill="#E4E4E7">"Debug at 2AM, ship by sunrise"</text>
+
+    <text x="24" y="220" fill="#52525B">08</text>
+    <text x="52" y="220" fill="#71717A"># running locally... <tspan fill="#22C55E">ready</tspan></text>
+    <rect x="234" y="209" width="6.5" height="12.5" rx="1" fill="#F37325">
+      <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Top Right: Currently -->
+  <g transform="translate(544, 1)">
+    <rect x="0" y="0" width="335" height="114" rx="12" fill="url(#av3Bg)" stroke="#27272A" stroke-width="1.2"/>
+    <text x="20" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8" fill="#A1A1AA">CURRENTLY</text>
+    <circle cx="312" cy="22" r="3.5" fill="#22C55E">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+
+    <g transform="translate(20, 42)">
+      <rect x="3" y="3" width="6" height="6" rx="1.5" fill="#F37325"/>
+      <text x="18" y="9.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#E4E4E7">Building intelligent web &amp; app solutions</text>
+
+      <rect x="3" y="27" width="6" height="6" rx="1.5" fill="#FAFAFA"/>
+      <text x="18" y="33.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#E4E4E7">Exploring ML, Deep Learning &amp; Systems</text>
+
+      <rect x="3" y="51" width="6" height="6" rx="1.5" fill="#22C55E"/>
+      <text x="18" y="57.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#E4E4E7">Open to collaborations &amp; open-source</text>
+    </g>
+  </g>
+
+  <!-- Bottom Right: GitHub-Authentic Contribution Grid -->
+  <g transform="translate(544, 127)">
+    <rect x="0" y="0" width="335" height="112" rx="12" fill="url(#av3Bg)" stroke="#27272A" stroke-width="1.2"/>
+    <text x="20" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8" fill="#A1A1AA">DEV RHYTHM</text>
+    <text x="315" y="26" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#71717A">2AM Mode</text>
+
+    <g transform="translate(20, 42)">
+      <!-- Row 1 -->
+      <rect x="0" y="0" width="14" height="14" rx="3" fill="#18181B"/>
+      <rect x="19" y="0" width="14" height="14" rx="3" fill="#166534">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="3.2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="38" y="0" width="14" height="14" rx="3" fill="#22C55E"/>
+      <rect x="57" y="0" width="14" height="14" rx="3" fill="#18181B"/>
+      <rect x="76" y="0" width="14" height="14" rx="3" fill="#4ADE80">
+        <animate attributeName="opacity" values="0.45;1;0.45" dur="2.7s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="95" y="0" width="14" height="14" rx="3" fill="#15803D"/>
+      <rect x="114" y="0" width="14" height="14" rx="3" fill="#14532D"/>
+      <rect x="133" y="0" width="14" height="14" rx="3" fill="#22C55E"/>
+      <rect x="152" y="0" width="14" height="14" rx="3" fill="#18181B"/>
+      <rect x="171" y="0" width="14" height="14" rx="3" fill="#4ADE80">
+        <animate attributeName="opacity" values="1;0.45;1" dur="3.4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="190" y="0" width="14" height="14" rx="3" fill="#15803D"/>
+      <rect x="209" y="0" width="14" height="14" rx="3" fill="#18181B"/>
+      <rect x="228" y="0" width="14" height="14" rx="3" fill="#166534"/>
+      <rect x="247" y="0" width="14" height="14" rx="3" fill="#22C55E"/>
+      <rect x="266" y="0" width="14" height="14" rx="3" fill="#14532D"/>
+      <rect x="285" y="0" width="14" height="14" rx="3" fill="#22C55E"/>
+
+      <!-- Row 2 -->
+      <rect x="0" y="19" width="14" height="14" rx="3" fill="#15803D"/>
+      <rect x="19" y="19" width="14" height="14" rx="3" fill="#4ADE80"/>
+      <rect x="38" y="19" width="14" height="14" rx="3" fill="#18181B"/>
+      <rect x="57" y="19" width="14" height="14" rx="3" fill="#22C55E">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="2.9s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="76" y="19" width="14" height="14" rx="3" fill="#14532D"/>
+      <rect x="95" y="19" width="14" height="14" rx="3" fill="#18181B"/>
+      <rect x="114" y="19" width="14" height="14" rx="3" fill="#22C55E"/>
+      <rect x="133" y="19" width="14" height="14" rx="3" fill="#166534"/>
+      <rect x="152" y="19" width="14" height="14" rx="3" fill="#4ADE80">
+        <animate attributeName="opacity" values="1;0.45;1" dur="3.1s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="171" y="19" width="14" height="14" rx="3" fill="#18181B"/>
+      <rect x="190" y="19" width="14" height="14" rx="3" fill="#22C55E"/>
+      <rect x="209" y="19" width="14" height="14" rx="3" fill="#15803D"/>
+      <rect x="228" y="19" width="14" height="14" rx="3" fill="#18181B"/>
+      <rect x="247" y="19" width="14" height="14" rx="3" fill="#14532D"/>
+      <rect x="266" y="19" width="14" height="14" rx="3" fill="#4ADE80">
+        <animate attributeName="opacity" values="0.45;1;0.45" dur="2.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="285" y="19" width="14" height="14" rx="3" fill="#18181B"/>
+
+      <!-- Row 3 -->
+      <rect x="0" y="38" width="14" height="14" rx="3" fill="#14532D"/>
+      <rect x="19" y="38" width="14" height="14" rx="3" fill="#18181B"/>
+      <rect x="38" y="38" width="14" height="14" rx="3" fill="#15803D"/>
+      <rect x="57" y="38" width="14" height="14" rx="3" fill="#4ADE80"/>
+      <rect x="76" y="38" width="14" height="14" rx="3" fill="#166534"/>
+      <rect x="95" y="38" width="14" height="14" rx="3" fill="#22C55E">
+        <animate attributeName="opacity" values="1;0.45;1" dur="3.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="114" y="38" width="14" height="14" rx="3" fill="#18181B"/>
+      <rect x="133" y="38" width="14" height="14" rx="3" fill="#15803D"/>
+      <rect x="152" y="38" width="14" height="14" rx="3" fill="#22C55E"/>
+      <rect x="171" y="38" width="14" height="14" rx="3" fill="#14532D"/>
+      <rect x="190" y="38" width="14" height="14" rx="3" fill="#18181B"/>
+      <rect x="209" y="38" width="14" height="14" rx="3" fill="#4ADE80"/>
+      <rect x="228" y="38" width="14" height="14" rx="3" fill="#15803D">
+        <animate attributeName="opacity" values="0.45;1;0.45" dur="2.8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="247" y="38" width="14" height="14" rx="3" fill="#18181B"/>
+      <rect x="266" y="38" width="14" height="14" rx="3" fill="#22C55E"/>
+      <rect x="285" y="38" width="14" height="14" rx="3" fill="#166534"/>
+    </g>
+  </g>
+</svg>
