@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 24" width="100%" role="img" aria-label="Animated Section Divider">
+  <defs>
+    <linearGradient id="divTrack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#27272F" stop-opacity="0"/>
+      <stop offset="15%" stop-color="#27272F" stop-opacity="1"/>
+      <stop offset="85%" stop-color="#27272F" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#27272F" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="divPulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F37325" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#F37325" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#F4AD3C" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#74C1D7" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="divClip">
+      <rect x="0" y="11" width="880" height="2" rx="1"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0" y="11" width="880" height="2" rx="1" fill="url(#divTrack)"/>
+  <g clip-path="url(#divClip)">
+    <rect x="-180" y="10.5" width="180" height="3" fill="url(#divPulse)">
+      <animate attributeName="x" values="-180;900" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Center Pulsing Node -->
+  <rect x="436" y="8" width="8" height="8" rx="2" transform="rotate(45 440 12)" fill="#18181B" stroke="#F37325" stroke-width="1.4">
+    <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="2.4s" repeatCount="indefinite"/>
+  </rect>
+</svg>

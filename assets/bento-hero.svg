@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="100%" role="img" aria-label="Andi Ikhlas Mallomo — Full-Stack, Mobile and AI Engineer">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0B0E"/>
+      <stop offset="55%" stop-color="#101015"/>
+      <stop offset="100%" stop-color="#15151C"/>
+    </linearGradient>
+
+    <radialGradient id="emberOrb" cx="22%" cy="78%" r="48%">
+      <stop offset="0%" stop-color="#F37325" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#F4AD3C" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0B0B0E" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="skyOrb" cx="82%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#74C1D7" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#A4D0A0" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0B0B0E" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accentText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F37325"/>
+      <stop offset="50%" stop-color="#F4AD3C"/>
+      <stop offset="100%" stop-color="#A4D0A0"/>
+    </linearGradient>
+
+    <linearGradient id="borderBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F37325" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F37325" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#F4AD3C" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="heroDots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFFFFF" opacity="0.1"/>
+    </pattern>
+
+    <clipPath id="heroFrameClip">
+      <rect x="1" y="1" width="878" height="298" rx="18"/>
+    </clipPath>
+
+    <path id="orbitText" d="M 10 42 a 32 32 0 1 1 64 0 a 32 32 0 1 1 -64 0"/>
+  </defs>
+
+  <!-- Main Card Frame -->
+  <g clip-path="url(#heroFrameClip)">
+    <rect x="1" y="1" width="878" height="298" rx="18" fill="url(#heroBg)"/>
+    <rect x="1" y="1" width="878" height="298" rx="18" fill="url(#heroDots)"/>
+
+    <!-- Animated Ambient Orbs -->
+    <ellipse cx="210" cy="235" rx="280" ry="170" fill="url(#emberOrb)">
+      <animate attributeName="cx" values="190;260;190" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="235;205;235" dur="10s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="720" cy="65" rx="240" ry="150" fill="url(#skyOrb)">
+      <animate attributeName="cx" values="730;660;730" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="65;95;65" dur="12s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Animated Top Shimmer Beam -->
+    <rect x="-220" y="1" width="220" height="2.2" fill="url(#borderBeam)">
+      <animate attributeName="x" values="-220;900" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1" y="1" width="878" height="298" rx="18" fill="none" stroke="#27272F" stroke-width="1.4"/>
+
+  <!-- Left Column: Brand, Status, Headline, Bio -->
+  <!-- A* Monogram + Brand Label -->
+  <g transform="translate(32, 28)">
+    <rect width="42" height="42" rx="11" fill="#141418" stroke="#2E2E36" stroke-width="1.2"/>
+    <path d="M13 29L21 12.2L29 29M16 24.2H26" stroke="#FAFAFA" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <circle cx="31.5" cy="12.2" r="3.2" fill="#F37325">
+      <animate attributeName="r" values="3.2;3.9;3.2" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.65;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Live Status Pill with Radar Ping -->
+  <g transform="translate(88, 34)">
+    <rect width="268" height="30" rx="15" fill="#131D19" stroke="#264C3E" stroke-width="1"/>
+    <circle cx="18" cy="15" r="4" fill="#34D399" opacity="0.6">
+      <animate attributeName="r" values="4;10;4" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.65;0;0.65" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="18" cy="15" r="3.6" fill="#34D399"/>
+    <text x="30" y="19" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#A7F3D0">
+      Open to Collaborate <tspan fill="#71717A" font-weight="500">· Makassar, UTC+8</tspan>
+    </text>
+  </g>
+
+  <!-- Rotating Orbit Badge -->
+  <g transform="translate(442, 14)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 42 42" to="360 42 42" dur="20s" repeatCount="indefinite"/>
+      <text font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.4" font-weight="600" letter-spacing="1.2" fill="#A1A1AA">
+        <textPath href="#orbitText" textLength="194">FULL-STACK · MOBILE · AI ·</textPath>
+      </text>
+    </g>
+    <circle cx="42" cy="42" r="3.5" fill="#F37325"/>
+  </g>
+
+  <!-- Hero Title & Tagline -->
+  <text x="32" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1.2" fill="#FAFAFA">Andi Ikhlas Mallomo</text>
+  <text x="32" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="-0.5" fill="url(#accentText)">Full-Stack, Mobile &amp; AI Engineer</text>
+
+  <text x="32" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#A1A1AA">Informatics Engineering @ <tspan fill="#E4E4E7" font-weight="600">FIKOM UMI</tspan> · <tspan fill="#E4E4E7" font-weight="600">IC-Labs Assistant</tspan></text>
+  <text x="32" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#A1A1AA">Co-Founder @ <tspan fill="#E4E4E7" font-weight="600">ELITECH Studio</tspan> · Building practical systems that ship.</text>
+
+  <!-- Bottom Highlight Pills -->
+  <g transform="translate(32, 238)">
+    <rect x="0" y="0" width="124" height="28" rx="14" fill="#1D1612" stroke="#F37325" stroke-opacity="0.45"/>
+    <text x="62" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#FDBA74">GPA 3.98 / 4.00</text>
+
+    <rect x="134" y="0" width="142" height="28" rx="14" fill="#141C19" stroke="#A4D0A0" stroke-opacity="0.4"/>
+    <text x="205" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#BBF7D0">10+ Live Systems</text>
+
+    <rect x="286" y="0" width="148" height="28" rx="14" fill="#131C21" stroke="#74C1D7" stroke-opacity="0.4"/>
+    <text x="360" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#BAE6FD">NVIDIA &amp; Dicoding</text>
+  </g>
+
+  <!-- Right Column: Animated Bento Terminal & Live Equalizer -->
+  <g transform="translate(544, 28)">
+    <!-- Terminal Card -->
+    <rect x="0" y="0" width="304" height="172" rx="14" fill="#131318" stroke="#2A2A34" stroke-width="1.2"/>
+    <!-- Window Dots -->
+    <circle cx="18" cy="18" r="4.2" fill="#EF4444"/>
+    <circle cx="33" cy="18" r="4.2" fill="#F59E0B"/>
+    <circle cx="48" cy="18" r="4.2" fill="#10B981"/>
+    <text x="288" y="21" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#71717A">zsh · ikhlaass</text>
+    <line x1="14" y1="34" x2="290" y2="34" stroke="#22222A"/>
+
+    <!-- Terminal Lines -->
+    <text x="16" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#F37325">$ <tspan fill="#E4E4E7">cat profile.json</tspan></text>
+    <text x="16" y="75" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#71717A">"focus": <tspan fill="#74C1D7">["Web", "Flutter", "AI"]</tspan>,</text>
+    <text x="16" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#71717A">"stack": <tspan fill="#A4D0A0">["Laravel", "Next.js", "TS"]</tspan>,</text>
+    <text x="16" y="113" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#71717A">"ship":  <tspan fill="#F4AD3C">"2AM commits &amp; clean UX"</tspan></text>
+
+    <!-- Animated Progress Bar inside Terminal -->
+    <text x="16" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#A1A1AA">building next idea...</text>
+    <rect x="16" y="144" width="248" height="7" rx="3.5" fill="#1F1F28"/>
+    <rect x="16" y="144" width="40" height="7" rx="3.5" fill="url(#accentText)">
+      <animate attributeName="width" values="28;248;248;28" keyTimes="0;0.6;0.85;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Blinking Cursor -->
+    <rect x="272" y="142" width="7" height="11" rx="1.5" fill="#F37325">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Bottom Mini Bento Card: Live Activity Wave -->
+    <rect x="0" y="184" width="304" height="60" rx="12" fill="#131318" stroke="#2A2A34" stroke-width="1.2"/>
+    <text x="16" y="207" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FAFAFA">Build Pulse</text>
+    <text x="16" y="225" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#71717A">Code · Ship · Iterate</text>
+
+    <!-- Animated Equalizer Bars -->
+    <g transform="translate(174, 196)">
+      <rect x="0" y="16" width="8" height="20" rx="3" fill="#F37325">
+        <animate attributeName="height" values="10;30;14;24;10" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="26;6;22;12;26" dur="1.8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="14" y="10" width="8" height="26" rx="3" fill="#F4AD3C">
+        <animate attributeName="height" values="24;12;32;16;24" dur="2.1s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="12;24;4;20;12" dur="2.1s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="28" y="18" width="8" height="18" rx="3" fill="#A4D0A0">
+        <animate attributeName="height" values="14;28;10;26;14" dur="1.6s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="22;8;26;10;22" dur="1.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="42" y="8" width="8" height="28" rx="3" fill="#74C1D7">
+        <animate attributeName="height" values="28;14;26;10;28" dur="2.3s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="8;22;10;26;8" dur="2.3s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="56" y="14" width="8" height="22" rx="3" fill="#F37325">
+        <animate attributeName="height" values="16;32;12;22;16" dur="1.9s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="20;4;24;14;20" dur="1.9s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="70" y="12" width="8" height="24" rx="3" fill="#F4AD3C">
+        <animate attributeName="height" values="20;10;28;18;20" dur="2.0s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="16;26;8;18;16" dur="2.0s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="84" y="18" width="8" height="18" rx="3" fill="#A4D0A0">
+        <animate attributeName="height" values="12;26;16;30;12" dur="1.7s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="24;10;20;6;24" dur="1.7s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="98" y="10" width="8" height="26" rx="3" fill="#74C1D7">
+        <animate attributeName="height" values="26;14;30;12;26" dur="2.2s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="10;22;6;24;10" dur="2.2s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+</svg>
